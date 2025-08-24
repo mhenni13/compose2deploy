@@ -29,17 +29,17 @@ A powerful CLI tool that transforms Docker Compose files into Kubernetes manifes
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/compose2k8s
-cd compose2k8s
+git clone https://github.com/mhenni13/compose2deploy
+cd compose2deploy
 
 # Install dependencies
 go mod tidy
 
 # Build the application
-go build -o compose2k8s
+go build -o compose2deploy
 
 # Run the application
-./compose2k8s
+./compose2deploy
 ```
 
 ### Alternative: Direct Run
@@ -53,7 +53,7 @@ go run main.go
 Launch the application and use the interactive menu:
 
 ```bash
-./compose2k8s
+./compose2deploy
 ```
 
 ### Main Menu Options
@@ -236,8 +236,8 @@ Contributions are welcome! Here's how to get started:
 
 ```bash
 # Clone your fork
-git clone https://github.com/yourusername/compose2k8s
-cd compose2k8s
+git clone https://github.com/mhenni13/compose2deploy
+cd compose2deploy
 
 # Install dependencies
 go mod tidy
@@ -246,8 +246,8 @@ go mod tidy
 go test ./...
 
 # Build and test
-go build -o compose2k8s
-./compose2k8s
+go build -o compose2deploy
+./compose2deploy
 ```
 
 
